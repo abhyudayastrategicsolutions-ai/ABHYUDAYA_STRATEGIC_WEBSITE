@@ -149,11 +149,16 @@ export default function Home() {
           <div className="service-grid">
             {services.map((service) => (
               <article className="service-card" key={service.number}>
-                <div className="service-number">{service.number} / CAPABILITY</div>
-                <div className="service-icon" aria-hidden="true">{service.icon}</div>
-                <h3>{service.title}</h3>
-                <p>{service.description}</p>
-                <a href="https://wa.me/918770425379?text=Hello%20Abhyudaya%2C%20I%27d%20like%20to%20discuss%20my%20business%20requirements." target="_blank" rel="noopener noreferrer">Discuss your requirement <span>↗</span></a>
+                <div className="service-card-image" aria-hidden="true">
+                  <span className="service-image-label">{service.number} / CAPABILITY</span>
+                  <span className="service-image-arrow">↗</span>
+                </div>
+                <div className="service-card-content">
+                  <div className="service-icon" aria-hidden="true">{service.icon}</div>
+                  <h3>{service.title}</h3>
+                  <p>{service.description}</p>
+                  <a href="https://wa.me/918770425379?text=Hello%20Abhyudaya%2C%20I%27d%20like%20to%20discuss%20my%20business%20requirements." target="_blank" rel="noopener noreferrer">Discuss your requirement <span>↗</span></a>
+                </div>
               </article>
             ))}
           </div>
