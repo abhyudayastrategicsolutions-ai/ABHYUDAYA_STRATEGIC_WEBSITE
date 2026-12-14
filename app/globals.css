@@ -216,3 +216,52 @@ button { font: inherit; }
  .visual-break-copy { width:calc(100% - 36px); }
  .image-band { min-height:400px; }
 }
+
+
+/* Full-bleed hero photography: image spans the entire hero, not a side card */
+.hero {
+  background: url('https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=2400&q=90') center 48%/cover no-repeat;
+  isolation: isolate;
+}
+.hero:before {
+  inset: 0;
+  width: auto;
+  height: auto;
+  border-radius: 0;
+  top: 0;
+  right: 0;
+  z-index: -1;
+  background: linear-gradient(90deg,
+    rgba(10,18,14,.97) 0%,
+    rgba(10,18,14,.91) 31%,
+    rgba(10,18,14,.72) 57%,
+    rgba(10,18,14,.48) 100%),
+    linear-gradient(0deg,rgba(10,18,14,.35),rgba(10,18,14,.12));
+}
+.hero-art {
+  background: transparent !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+}
+.hero-art:before { display: none !important; }
+.hero-image-overlay { display: none; }
+.hero-image-caption {
+  left: auto;
+  right: 0;
+  bottom: 42px;
+  max-width: 330px;
+  text-align: right;
+  text-shadow: 0 2px 20px rgba(0,0,0,.5);
+}
+.hero-image-tag { right: 0; }
+@media(max-width:850px) {
+  .hero:before {
+    background: linear-gradient(180deg,rgba(10,18,14,.78),rgba(10,18,14,.94));
+  }
+  .hero-art { min-height: 160px; }
+  .hero-image-caption { right: 0; bottom: 8px; }
+}
+@media(max-width:600px) {
+  .hero-art { min-height: 120px; }
+  .hero-image-caption { display: none; }
+}
