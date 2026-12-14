@@ -2,20 +2,32 @@ const services = [
   {
     number: "01",
     icon: "↗",
-    title: "Growth & Performance",
-    description: "Build a stronger pipeline with performance marketing, lead generation and growth strategies designed around measurable business outcomes."
+    title: "Growth & Performance Marketing",
+    description: "Reach the right audience and turn attention into action with performance-led campaigns, paid advertising, lead generation and growth strategy."
   },
   {
     number: "02",
     icon: "⌘",
-    title: "Web & Digital Development",
-    description: "Create a digital foundation that earns trust and supports growth — from websites and landing pages to custom business platforms."
+    title: "Website, App & Software Development",
+    description: "Build a stronger digital foundation with high-performing websites, conversion-focused landing pages, custom applications and business software."
   },
   {
     number: "03",
     icon: "⌁",
-    title: "Automation & Intelligence",
-    description: "Reduce repetitive work and gain clarity with connected workflows, business dashboards, CRM systems and practical automation."
+    title: "AI Automation & Business Dashboards",
+    description: "Connect your tools, simplify repetitive work and make better decisions with AI-enabled workflows, CRM automation and clear business dashboards."
+  },
+  {
+    number: "04",
+    icon: "◎",
+    title: "Digital Marketing & Social Media Management",
+    description: "Build a consistent digital presence through content planning, social media management, brand communication and channel-specific marketing."
+  },
+  {
+    number: "05",
+    icon: "✳",
+    title: "Creative Design, Video & Advertising",
+    description: "Make your brand stand out with strategic creatives, product visuals, motion graphics, promotional videos and advertising content."
   }
 ];
 
