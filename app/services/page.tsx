@@ -1,0 +1,21 @@
+const services = [
+["01","Performance Marketing","Reach high-intent audiences, generate qualified leads and improve campaign performance through focused paid advertising and data-led optimisation.","photo-1460925895917-afdab827c52f"],
+["02","Digital Marketing","Build a stronger online presence with connected digital campaigns, audience targeting, channel planning and measurable marketing activity.","photo-1558655146-9f40138edfeb"],
+["03","Social Media Management","Create a consistent and engaging social presence through content calendars, platform management, community engagement and performance tracking.","photo-1611162617474-5b21e879e113"],
+["04","Branding","Shape a distinctive brand identity with clear positioning, visual direction, brand messaging and consistent communication.","photo-1634942536790-2536e7c7c8c8"],
+["05","Web Design","Create modern, responsive and user-focused websites that communicate your value, build trust and turn visitors into enquiries.","photo-1498050108023-c5249f4df085"],
+["06","Search Engine Optimisation","Improve your search visibility through technical SEO, on-page optimisation, keyword strategy and content improvements.","photo-1460925895917-afdab827c52f"],
+["07","App Development","Turn ideas into practical mobile and web applications designed around your users, workflows and business requirements.","photo-1512499617640-c74ae3a79d37"],
+["08","Software Development","Build custom software and digital systems that solve operational challenges, connect processes and support business growth.","photo-1518770660439-4636190af475"],
+["09","AI Automation & Business Dashboards","Reduce repetitive work and gain clearer business insights with AI-powered workflows, process automation and decision-ready dashboards.","photo-1519389950473-47ba0277781c"],
+["10","Creative Design, Video & Advertising","Bring your message to life through creative concepts, ad designs, product visuals, motion graphics, promotional videos and campaign assets.","photo-1492619375914-88005aa9e8fb"]
+];
+export default function ServicesPage() {
+ return <main className="site-shell inner-page">
+  <header className="site-header"><div className="container nav"><a className="brand" href="/"><span className="brand-mark">A</span><span>ABHYUDAYA<span>STRATEGIC SOLUTIONS</span></span></a><nav className="nav-links"><a href="/about">About</a><a href="/services">Services</a><a href="/work">Our Work</a></nav><a className="nav-cta" href="/contact">LET&apos;S TALK ↗</a></div></header>
+  <section className="inner-hero services-hero"><div className="container"><div className="eyebrow">OUR CAPABILITIES</div><h1>The right thinking. <em>The right execution.</em></h1><p>Explore the capabilities we bring together to help businesses grow, modernise and operate smarter.</p></div></section>
+  <section className="section service-section"><div className="container"><div className="service-grid">{services.map(([number,title,description,image])=><article className="service-card" key={number}><div className="service-card-image" style={{backgroundImage:"url(https://images.unsplash.com/"+image+"?auto=format&fit=crop&w=1200&q=88)"}}><span className="service-image-label">{number} / CAPABILITY</span><span className="service-image-arrow">↗</span></div><div className="service-card-content"><h3>{title}</h3><p>{description}</p><a href="https://wa.me/918770425379?text=Hello%20Abhyudaya%2C%20I%27d%20like%20to%20discuss%20my%20business%20requirements." target="_blank" rel="noopener noreferrer">Discuss your requirement <span>↗</span></a></div></article>)}</div></div></section>
+  <section className="cta-section"><div className="container cta-inner"><div><div className="section-kicker">HAVE A REQUIREMENT?</div><h2>Let&apos;s Build.</h2></div><a className="cta-button" href="/contact">TELL US WHAT YOU NEED ↗</a></div></section>
+  <footer className="site-footer"><div className="container footer-inner"><a className="brand" href="/"><span className="brand-mark">A</span><span>ABHYUDAYA<span>STRATEGIC SOLUTIONS</span></span></a><span>© {new Date().getFullYear()} ABHYUDAYA STRATEGIC SOLUTIONS</span><div className="footer-links"><a href="/about">About</a><a href="/services">Services</a><a href="/work">Our Work</a></div></div></footer>
+ </main>;
+}
