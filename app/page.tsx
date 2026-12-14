@@ -137,6 +137,7 @@ export default function Home() {
               Every business has a different starting point, a different set of challenges and a different idea of success. We bring strategy, technology and creative thinking together to help make progress practical.
             </p>
             <div className="about-aside">We don&apos;t begin with a list of services. We begin by understanding <span>what your business actually needs.</span></div>
+            <a className="text-page-link" href="/about">Discover Abhyudaya <span>↗</span></a>
           </div>
         </div>
       </section>
@@ -210,6 +211,7 @@ export default function Home() {
             </div>
             <a className="button-primary" href="/work">Explore Our Work <span>↗</span></a>
           </div>
+          <a className="text-page-link" href="/work">View all case studies <span>↗</span></a>
         </div>
       </section>
 
