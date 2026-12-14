@@ -79,10 +79,10 @@ export default function Home() {
             <span>ABSTAT<span>STRATEGIC SOLUTIONS</span></span>
           </a>
           <nav className="nav-links" aria-label="Main navigation">
-            <a href="#about">About</a>
-            <a href="#services">Services</a>
+            <a href="/about">About</a>
+            <a href="/services">Services</a>
             <a href="#approach">Our Approach</a>
-            <a href="#work">Our Work</a>
+            <a href="/work">Our Work</a>
           </nav>
           <a className="nav-cta" href="https://wa.me/918770425379?text=Hello%20Abhyudaya%2C%20I%27d%20like%20to%20discuss%20my%20business%20requirements." target="_blank" rel="noopener noreferrer">LET&apos;S TALK <span>↗</span></a>
         </div>
@@ -98,7 +98,7 @@ export default function Home() {
             </p>
             <div className="hero-actions">
               <a className="button-primary" href="https://wa.me/918770425379?text=Hello%20Abhyudaya%2C%20I%27d%20like%20to%20discuss%20my%20business%20requirements." target="_blank" rel="noopener noreferrer">Let&apos;s Discuss Your Business <span>↗</span></a>
-              <a className="button-link" href="#work">Explore Our Work <span>→</span></a>
+              <a className="button-link" href="/work">Explore Our Work <span>→</span></a>
             </div>
             <div className="hero-note">Strategy meets execution.</div>
           </div>
@@ -143,25 +143,15 @@ export default function Home() {
 
       <section className="section service-section" id="services">
         <div className="container">
-          <div className="section-kicker">WHAT WE DO</div>
-          <h2 className="section-heading">The right thinking. <em>The right execution.</em></h2>
-          <p className="section-intro">A connected set of capabilities to help you move from business challenges to meaningful outcomes.</p>
-          <div className="service-grid">
-            {services.map((service) => (
-              <article className="service-card" key={service.number}>
-                <div className="service-card-image" aria-hidden="true">
-                  <span className="service-image-label">{service.number} / CAPABILITY</span>
-                  <span className="service-image-arrow">↗</span>
-                </div>
-                <div className="service-card-content">
-                  <div className="service-icon" aria-hidden="true">{service.icon}</div>
-                  <h3>{service.title}</h3>
-                  <p>{service.description}</p>
-                  <a href="https://wa.me/918770425379?text=Hello%20Abhyudaya%2C%20I%27d%20like%20to%20discuss%20my%20business%20requirements." target="_blank" rel="noopener noreferrer">Discuss your requirement <span>↗</span></a>
-                </div>
-              </article>
-            ))}
+          <div className="section-kicker">OUR CAPABILITIES</div>
+          <h2 className="section-heading">Everything your business needs to <em>move forward.</em></h2>
+          <p className="section-intro">From strategy and marketing to technology and creative execution, bring the right capabilities together under one roof.</p>
+          <div className="service-overview-grid">
+            <article><span>01 / GROWTH</span><h3>Marketing & Brand Growth</h3><p>Performance marketing, digital marketing, social media management, branding and SEO.</p></article>
+            <article><span>02 / DIGITAL</span><h3>Digital Products & Technology</h3><p>Web design, app development, software development and business-focused digital solutions.</p></article>
+            <article><span>03 / INTELLIGENCE</span><h3>Automation & Creative</h3><p>AI automation, business dashboards, creative design, video and advertising.</p></article>
           </div>
+          <a className="text-page-link" href="/services">Explore all services <span>↗</span></a>
         </div>
       </section>
 
@@ -218,15 +208,15 @@ export default function Home() {
               <h3>Let&apos;s talk about what you&apos;re building.</h3>
               <p>We&apos;re shaping this space around real projects, practical outcomes and the problems we help businesses solve. Our work stories will be added here as each case study is prepared.</p>
             </div>
-            <a className="button-primary" href="https://wa.me/918770425379?text=Hello%20Abhyudaya%2C%20I%27d%20like%20to%20discuss%20my%20business%20requirements." target="_blank" rel="noopener noreferrer">Start a Conversation <span>↗</span></a>
+            <a className="button-primary" href="/work">Explore Our Work <span>↗</span></a>
           </div>
         </div>
       </section>
 
-      <section className="cta-section" id="contact">
+      <section className="cta-section" id="contact">\n        <div className="cta-photo-type" aria-hidden="true">LET&apos;S BUILD</div>
         <div className="container cta-inner">
-          <div><div className="section-kicker">YOUR NEXT STEP STARTS HERE</div><h2>Let&apos;s Build What&apos;s Next.</h2></div>
-          <a className="cta-button" href="https://wa.me/918770425379?text=Hello%20Abhyudaya%2C%20I%27d%20like%20to%20discuss%20my%20business%20requirements." target="_blank" rel="noopener noreferrer">LET&apos;S DISCUSS YOUR BUSINESS ↗</a>
+          <div><div className="section-kicker">YOUR NEXT STEP STARTS HERE</div><h2>Let&apos;s Build.</h2></div>
+          <a className="cta-button" href="/contact">START A PROJECT ↗</a>
         </div>
       </section>
 
@@ -234,7 +224,7 @@ export default function Home() {
         <div className="container footer-inner">
           <a className="brand" href="#home"><span className="brand-mark">A</span><span>ABSTAT<span>STRATEGIC SOLUTIONS</span></span></a>
           <span>© {new Date().getFullYear()} ABHYUDAYA STRATEGIC SOLUTIONS</span>
-          <div className="footer-links"><a href="#about">About</a><a href="#services">Services</a><a href="https://wa.me/918770425379?text=Hello%20Abhyudaya%2C%20I%27d%20like%20to%20discuss%20my%20business%20requirements." target="_blank" rel="noopener noreferrer">Contact</a></div>
+          <div className="footer-links"><a href="/about">About</a><a href="/services">Services</a><a href="https://wa.me/918770425379?text=Hello%20Abhyudaya%2C%20I%27d%20like%20to%20discuss%20my%20business%20requirements." target="_blank" rel="noopener noreferrer">Contact</a></div>
         </div>
       </footer>
     </main>
