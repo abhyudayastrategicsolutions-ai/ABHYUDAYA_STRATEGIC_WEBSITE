@@ -42,7 +42,7 @@ export default function Home() {
             <a href="#approach">Our Approach</a>
             <a href="#work">Our Work</a>
           </nav>
-          <a className="nav-cta" href="#contact">LET&apos;S TALK <span>↗</span></a>
+          <a className="nav-cta" href="https://wa.me/918770425379?text=Hello%20ABSTAT%2C%20I%27d%20like%20to%20discuss%20my%20business%20requirements." target="_blank" rel="noopener noreferrer">LET&apos;S TALK <span>↗</span></a>
         </div>
       </header>
 
@@ -55,7 +55,7 @@ export default function Home() {
               We help businesses grow, strengthen their digital presence and streamline operations through strategic thinking, technology and creative execution.
             </p>
             <div className="hero-actions">
-              <a className="button-primary" href="#contact">Let&apos;s Discuss Your Business <span>↗</span></a>
+              <a className="button-primary" href="https://wa.me/918770425379?text=Hello%20ABSTAT%2C%20I%27d%20like%20to%20discuss%20my%20business%20requirements." target="_blank" rel="noopener noreferrer">Let&apos;s Discuss Your Business <span>↗</span></a>
               <a className="button-link" href="#work">Explore Our Work <span>→</span></a>
             </div>
             <div className="hero-note">Strategy meets execution.</div>
@@ -103,7 +103,7 @@ export default function Home() {
                 <div className="service-icon" aria-hidden="true">{service.icon}</div>
                 <h3>{service.title}</h3>
                 <p>{service.description}</p>
-                <a href="#contact">Discuss your requirement <span>↗</span></a>
+                <a href="https://wa.me/918770425379?text=Hello%20ABSTAT%2C%20I%27d%20like%20to%20discuss%20my%20business%20requirements." target="_blank" rel="noopener noreferrer">Discuss your requirement <span>↗</span></a>
               </article>
             ))}
           </div>
@@ -153,7 +153,7 @@ export default function Home() {
               <h3>Let&apos;s talk about what you&apos;re building.</h3>
               <p>We&apos;re shaping this space around real projects, practical outcomes and the problems we help businesses solve. Our work stories will be added here as each case study is prepared.</p>
             </div>
-            <a className="button-primary" href="#contact">Start a Conversation <span>↗</span></a>
+            <a className="button-primary" href="https://wa.me/918770425379?text=Hello%20ABSTAT%2C%20I%27d%20like%20to%20discuss%20my%20business%20requirements." target="_blank" rel="noopener noreferrer">Start a Conversation <span>↗</span></a>
           </div>
         </div>
       </section>
@@ -161,7 +161,7 @@ export default function Home() {
       <section className="cta-section" id="contact">
         <div className="container cta-inner">
           <div><div className="section-kicker">YOUR NEXT STEP STARTS HERE</div><h2>Let&apos;s Build What&apos;s Next.</h2></div>
-          <a className="cta-button" href="mailto:hello@abstat.in">LET&apos;S DISCUSS YOUR BUSINESS ↗</a>
+          <a className="cta-button" href="https://wa.me/918770425379?text=Hello%20ABSTAT%2C%20I%27d%20like%20to%20discuss%20my%20business%20requirements." target="_blank" rel="noopener noreferrer">LET&apos;S DISCUSS YOUR BUSINESS ↗</a>
         </div>
       </section>
 
@@ -169,7 +169,7 @@ export default function Home() {
         <div className="container footer-inner">
           <a className="brand" href="#home"><span className="brand-mark">A</span><span>ABSTAT<span>STRATEGIC SOLUTIONS</span></span></a>
           <span>© {new Date().getFullYear()} ABHYUDAYA STRATEGIC SOLUTIONS</span>
-          <div className="footer-links"><a href="#about">About</a><a href="#services">Services</a><a href="#contact">Contact</a></div>
+          <div className="footer-links"><a href="#about">About</a><a href="#services">Services</a><a href="https://wa.me/918770425379?text=Hello%20ABSTAT%2C%20I%27d%20like%20to%20discuss%20my%20business%20requirements." target="_blank" rel="noopener noreferrer">Contact</a></div>
         </div>
       </footer>
     </main>
