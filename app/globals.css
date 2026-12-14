@@ -265,3 +265,40 @@ button { font: inherit; }
   .hero-art { min-height: 120px; }
   .hero-image-caption { display: none; }
 }
+
+
+/* Move the office photograph from the 'Built for What's Next' band
+   to the About / Strategic Growth Partner section. */
+.image-statement {
+  background: #111816 !important;
+  min-height: 360px;
+}
+.image-statement-image,
+.image-statement-shade {
+  display: none !important;
+}
+#about.section {
+  position: relative;
+  isolation: isolate;
+  min-height: 560px;
+  display: flex;
+  align-items: center;
+  background: url('https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=2200&q=90') center 48%/cover no-repeat;
+}
+#about.section:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(90deg,
+    rgba(10,18,14,.94) 0%,
+    rgba(10,18,14,.88) 45%,
+    rgba(10,18,14,.72) 100%);
+}
+#about .about-grid {
+  position: relative;
+  z-index: 1;
+}
+@media(max-width:850px) {
+  #about.section { min-height: auto; }
+}
