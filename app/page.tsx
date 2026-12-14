@@ -72,12 +72,10 @@ export default function Home() {
             </div>
             <div className="hero-note">Strategy meets execution.</div>
           </div>
-          <div className="hero-art" aria-label="Abstract ABSTAT strategy visual">
-            <div className="orbit" />
-            <div className="art-core"><div className="core-symbol">A.</div></div>
-            <div className="float-card float-one"><strong>THINK</strong>Clarity before action</div>
-            <div className="float-card float-two"><strong>BUILD</strong>Ideas into outcomes</div>
-            <i className="art-dot dot-one" /><i className="art-dot dot-two" />
+          <div className="hero-art" role="img" aria-label="Premium modern office with glass walls and warm architectural lighting">
+            <div className="hero-image-overlay" />
+            <div className="hero-image-caption"><span>01 / THE ABHYUDAYA APPROACH</span><strong>Space to think.<br/>Clarity to move.</strong></div>
+            <div className="hero-image-tag">STRATEGY MEETS EXECUTION <b>↗</b></div>
           </div>
         </div>
       </section>
@@ -87,6 +85,16 @@ export default function Home() {
           <span>Built around your business</span><strong>STRATEGY FIRST</strong><span>Technology with purpose</span><strong>EXECUTION THAT MATTERS</strong>
         </div>
       </div>
+
+      <section className="image-statement" aria-label="A modern workspace">
+        <div className="image-statement-image" />
+        <div className="image-statement-shade" />
+        <div className="container image-statement-content">
+          <span>BUILT FOR WHAT'S NEXT</span>
+          <h2>Good businesses deserve<br/><em>thoughtful transformation.</em></h2>
+          <p>We bring business thinking, digital capability and creative execution into one connected partnership.</p>
+        </div>
+      </section>
 
       <section className="section" id="about">
         <div className="container about-grid">
@@ -122,6 +130,11 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="visual-break">
+        <div className="visual-break-photo" />
+        <div className="visual-break-copy"><span>FROM POSSIBILITY TO PROGRESS</span><h2>Make your next move<br/><em>your best move.</em></h2></div>
+      </section>
+
       <section className="section">
         <div className="container">
           <div className="section-kicker">HOW WE CREATE VALUE</div>
@@ -140,6 +153,11 @@ export default function Home() {
             </article>
           </div>
         </div>
+      </section>
+
+      <section className="image-band" aria-label="Modern collaborative workspace">
+        <div className="image-band-overlay" />
+        <div className="container image-band-inner"><span>ONE PARTNER. CONNECTED CAPABILITIES.</span><strong>Think strategically.<br/>Build intelligently.<br/>Grow confidently.</strong></div>
       </section>
 
       <section className="section" id="approach">
