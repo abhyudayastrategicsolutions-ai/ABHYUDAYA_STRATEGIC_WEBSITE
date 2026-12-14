@@ -2,32 +2,62 @@ const services = [
   {
     number: "01",
     icon: "↗",
-    title: "Growth & Performance Marketing",
-    description: "Reach the right audience and turn attention into action with performance-led campaigns, paid advertising, lead generation and growth strategy."
+    title: "Performance Marketing",
+    description: "Reach high-intent audiences, generate qualified leads and improve campaign performance through focused paid advertising and data-led optimisation."
   },
   {
     number: "02",
-    icon: "⌘",
-    title: "Website, App & Software Development",
-    description: "Build a stronger digital foundation with high-performing websites, conversion-focused landing pages, custom applications and business software."
+    icon: "◎",
+    title: "Digital Marketing",
+    description: "Build a stronger online presence with connected digital campaigns, audience targeting, channel planning and measurable marketing activity."
   },
   {
     number: "03",
-    icon: "⌁",
-    title: "AI Automation & Business Dashboards",
-    description: "Connect your tools, simplify repetitive work and make better decisions with AI-enabled workflows, CRM automation and clear business dashboards."
+    icon: "◉",
+    title: "Social Media Management",
+    description: "Create a consistent and engaging social presence through content calendars, platform management, community engagement and performance tracking."
   },
   {
     number: "04",
-    icon: "◎",
-    title: "Digital Marketing & Social Media Management",
-    description: "Build a consistent digital presence through content planning, social media management, brand communication and channel-specific marketing."
+    icon: "✳",
+    title: "Branding",
+    description: "Shape a distinctive brand identity with clear positioning, visual direction, brand messaging and consistent communication."
   },
   {
     number: "05",
-    icon: "✳",
+    icon: "▧",
+    title: "Web Design",
+    description: "Create modern, responsive and user-focused websites that communicate your value, build trust and turn visitors into enquiries."
+  },
+  {
+    number: "06",
+    icon: "⌕",
+    title: "Search Engine Optimisation",
+    description: "Improve your search visibility through technical SEO, on-page optimisation, keyword strategy and content improvements."
+  },
+  {
+    number: "07",
+    icon: "▣",
+    title: "App Development",
+    description: "Turn ideas into practical mobile and web applications designed around your users, workflows and business requirements."
+  },
+  {
+    number: "08",
+    icon: "⌘",
+    title: "Software Development",
+    description: "Build custom software and digital systems that solve operational challenges, connect processes and support business growth."
+  },
+  {
+    number: "09",
+    icon: "⌁",
+    title: "AI Automation & Business Dashboards",
+    description: "Reduce repetitive work and gain clearer business insights with AI-powered workflows, process automation and decision-ready dashboards."
+  },
+  {
+    number: "10",
+    icon: "▶",
     title: "Creative Design, Video & Advertising",
-    description: "Make your brand stand out with strategic creatives, product visuals, motion graphics, promotional videos and advertising content."
+    description: "Bring your message to life through creative concepts, ad designs, product visuals, motion graphics, promotional videos and campaign assets."
   }
 ];
 
