@@ -582,3 +582,7 @@ button { font: inherit; }
  .case-image { min-height:270px; }
  .case-list { gap:50px; }
 }
+
+/* Keep image-filled LET'S BUILD typography visible above the CTA background */
+.cta-photo-type { z-index:0; }
+.cta-inner { position:relative; z-index:1; }
